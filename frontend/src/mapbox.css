@@ -1,0 +1,92 @@
+/* Mapbox GL CSS - Add this to your main CSS file or import in your component */
+@import 'mapbox-gl/dist/mapbox-gl.css';
+
+/* Custom Mapbox overrides for dark theme */
+.mapboxgl-popup-content {
+  background: rgba(30, 41, 59, 0.95) !important;
+  color: white !important;
+  border-radius: 8px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+}
+
+.mapboxgl-popup-anchor-top .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-top-right .mapboxgl-popup-tip {
+  border-bottom-color: rgba(30, 41, 59, 0.95) !important;
+}
+
+.mapboxgl-popup-anchor-bottom .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom-left .mapboxgl-popup-tip,
+.mapboxgl-popup-anchor-bottom-right .mapboxgl-popup-tip {
+  border-top-color: rgba(30, 41, 59, 0.95) !important;
+}
+
+.mapboxgl-popup-anchor-left .mapboxgl-popup-tip {
+  border-right-color: rgba(30, 41, 59, 0.95) !important;
+}
+
+.mapboxgl-popup-anchor-right .mapboxgl-popup-tip {
+  border-left-color: rgba(30, 41, 59, 0.95) !important;
+}
+
+/* Navigation control styling */
+.mapboxgl-ctrl-group {
+  background: rgba(30, 41, 59, 0.9) !important;
+  backdrop-filter: blur(8px) !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(71, 85, 105, 0.5) !important;
+}
+
+.mapboxgl-ctrl-group button {
+  background: transparent !important;
+  color: white !important;
+}
+
+.mapboxgl-ctrl-group button:hover {
+  background: rgba(59, 130, 246, 0.2) !important;
+}
+
+/* Geolocate control */
+.mapboxgl-ctrl-geolocate {
+  background: rgba(30, 41, 59, 0.9) !important;
+}
+
+.mapboxgl-ctrl-geolocate.mapboxgl-ctrl-geolocate-active {
+  background: rgba(59, 130, 246, 0.8) !important;
+}
+
+/* Attribution control */
+.mapboxgl-ctrl-attrib {
+  background: rgba(30, 41, 59, 0.8) !important;
+  color: rgba(148, 163, 184, 0.8) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+.mapboxgl-ctrl-attrib a {
+  color: rgba(59, 130, 246, 0.8) !important;
+}
+
+/* Custom satellite marker styles */
+.satellite-marker {
+  transition: all 0.2s ease;
+}
+
+.satellite-marker:hover {
+  transform: scale(1.2);
+}
+
+.satellite-marker.selected {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(59, 130, 246, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+  }
+}
